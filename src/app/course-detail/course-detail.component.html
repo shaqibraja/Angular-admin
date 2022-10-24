@@ -1,0 +1,308 @@
+<div class="container-fluid position-relative d-flex p-0">
+
+
+    <app-sidebar></app-sidebar>
+
+
+    <!-- Content Start -->
+    <div class="content">
+        <!-- Navbar Start -->
+        <nav class="navbar navbar-expand bg-secondary navbar-dark sticky-top px-4 py-0">
+            <a href="index.html" class="navbar-brand d-flex d-lg-none me-4">
+                <h2 class="text-primary mb-0"><i class="fa fa-user-edit"></i></h2>
+            </a>
+            <a href="#" class="sidebar-toggler flex-shrink-0">
+                <i class="fa fa-bars"></i>
+            </a>
+            <form class="d-none d-md-flex ms-4">
+                <input class="form-control bg-dark border-0" type="search" placeholder="Search">
+            </form>
+            <div class="navbar-nav align-items-center ms-auto">
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                        <i class="fa fa-envelope me-lg-2"></i>
+                        <span class="d-none d-lg-inline-flex">Messages</span>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-end bg-secondary border-0 rounded-0 rounded-bottom m-0">
+                        <a href="#" class="dropdown-item">
+                            <div class="d-flex align-items-center">
+                                <img class="rounded-circle" src="assets/img/user.jpg" alt=""
+                                    style="width: 40px; height: 40px;">
+                                <div class="ms-2">
+                                    <h6 class="fw-normal mb-0">Jhon send you a message</h6>
+                                    <small>15 minutes ago</small>
+                                </div>
+                            </div>
+                        </a>
+                        <hr class="dropdown-divider">
+                        <a href="#" class="dropdown-item">
+                            <div class="d-flex align-items-center">
+                                <img class="rounded-circle" src="assets/img/user.jpg" alt=""
+                                    style="width: 40px; height: 40px;">
+                                <div class="ms-2">
+                                    <h6 class="fw-normal mb-0">Jhon send you a message</h6>
+                                    <small>15 minutes ago</small>
+                                </div>
+                            </div>
+                        </a>
+                        <hr class="dropdown-divider">
+                        <a href="#" class="dropdown-item">
+                            <div class="d-flex align-items-center">
+                                <img class="rounded-circle" src="assets/img/user.jpg" alt=""
+                                    style="width: 40px; height: 40px;">
+                                <div class="ms-2">
+                                    <h6 class="fw-normal mb-0">Jhon send you a message</h6>
+                                    <small>15 minutes ago</small>
+                                </div>
+                            </div>
+                        </a>
+                        <hr class="dropdown-divider">
+                        <a href="#" class="dropdown-item text-center">See all message</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                        <i class="fa fa-bell me-lg-2"></i>
+                        <span class="d-none d-lg-inline-flex">Notificatin</span>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-end bg-secondary border-0 rounded-0 rounded-bottom m-0">
+                        <a href="#" class="dropdown-item">
+                            <h6 class="fw-normal mb-0">Profile updated</h6>
+                            <small>15 minutes ago</small>
+                        </a>
+                        <hr class="dropdown-divider">
+                        <a href="#" class="dropdown-item">
+                            <h6 class="fw-normal mb-0">New user added</h6>
+                            <small>15 minutes ago</small>
+                        </a>
+                        <hr class="dropdown-divider">
+                        <a href="#" class="dropdown-item">
+                            <h6 class="fw-normal mb-0">Password changed</h6>
+                            <small>15 minutes ago</small>
+                        </a>
+                        <hr class="dropdown-divider">
+                        <a href="#" class="dropdown-item text-center">See all notifications</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                        <img class="rounded-circle me-lg-2" src="assets/img/user.jpg" alt=""
+                            style="width: 40px; height: 40px;">
+                        <span class="d-none d-lg-inline-flex">John Doe</span>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-end bg-secondary border-0 rounded-0 rounded-bottom m-0">
+                        <a href="#" class="dropdown-item">My Profile</a>
+                        <a href="#" class="dropdown-item">Settings</a>
+                        <a href="#" class="dropdown-item">Log Out</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <!-- Navbar End -->
+
+        <!-- Form Start -->
+        <div class="container-fluid pt-4 px-4">
+            <div class="row g-4">
+
+                <div class="col-sm-12 col-xl-12">
+                    <div class="bg-secondary rounded h-100 p-4">
+                        <h6 class="mb-4">Add Course</h6>
+                        <form [formGroup]="addForm" novalidate class="form">
+                            <div style="float: left;" class="col-sm-6 col-xl-6">
+                                <div class="row mb-3">
+                                    <label for="inputEmail3" class="col-sm-3 col-form-label">Course Name:</label><br />
+                                    <div class="col-sm-10">
+                                        <select formControlName="course_name" name="course_name" class="form-control"
+                                            style="background-color:#000;" id="inputEmail3">
+                                            <option value="">Select Course</option>
+                                            <option value="Engineering Nurture">Engineering Nurture</option>
+                                            <option value="Engineering Enthusiast">Engineering Enthusiast</option>
+                                            <option value="Engineering Leader">Engineering Leader</option>
+                                            <option value="Medical Nurture">Medical Nurture</option>
+                                            <option value="Medical Enthusiast">Medical Enthusiast</option>
+                                            <option value="Medical Leader">Medical Leader</option>
+                                            <option value="Foundation Nurutre">Foundation Nurutre</option>
+
+                                            <option value="Foundation Enthusiast">Foundation Enthusiast</option>
+                                            <option value="Foundation Leader">Foundation Leader</option>
+                                            <option value="Pre-Foundation Nurutre">Pre-Foundation Nurutre</option>
+                                            <option value="Pre-Foundation Enthusiast">Pre-Foundation Enthusiast</option>
+                                            <option value="Pre-Foundation Leader">Pre-Foundation Leader</option>
+                                            <option value="CUET Nurutre">CUET Nurutre</option>
+                                            <option value="CUET Enthusiast">CUET Enthusiast</option>
+                                            <option value="CUET Leader">CUET Leader</option>
+                                            <option value="A.B.J Nurutre">A.B.J Nurutre</option>
+                                            <option value="A.B.J Enthusiast
+                                            ">A.B.J Enthusiast
+                                            </option>
+                                            <option value="A.B.J Leader">A.B.J Leader</option>
+
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="float: left;" class="col-sm-6 col-xl-^">
+                                <div class="row mb-3">
+                                    <label for="inputEmail3" class="col-sm-3 col-form-label">Duration:</label><br />
+                                    <div class="col-sm-10">
+                                        <input type="text" formControlName="duration" name="duration"
+                                            class="form-control" id="inputEmail3">
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="float: left;" class="col-sm-6 col-xl-6">
+                                <div class="row mb-3">
+                                    <label for="inputEmail3" class="col-sm-4 col-form-label">Course Start
+                                        Date:</label><br />
+                                    <div class="col-sm-10">
+                                        <input type="text" formControlName="course_start_date" name="course_start_date"
+                                            class="form-control" id="inputEmail3">
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="float: left;" class="col-sm-6 col-xl-6">
+                                <div class="row mb-3">
+                                    <label for="inputEmail3" class="col-sm-4 col-form-label">Course
+                                        Completion:</label><br />
+                                    <div class="col-sm-10">
+                                        <input type="text" formControlName="course_completion" name="course_completion"
+                                            class="form-control" id="inputEmail3">
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="float: left;" class="col-sm-6 col-xl-6">
+                                <div class="row mb-3">
+                                    <label for="inputPassword3" class="col-sm-3 col-form-label">Fees:</label><br />
+                                    <div class="col-sm-10">
+                                        <input type="text" formControlName="fees" name="fees" class="form-control"
+                                            id="inputPassword3">
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="float: left;" class="col-sm-6 col-xl-6">
+                                <div class="row mb-3">
+                                    <label for="inputPassword3" class="col-sm-4 col-form-label">Students
+                                        Benefits:</label><br />
+                                    <div class="col-sm-10">
+                                        <input type="text" formControlName="student_benefit" name="student_benefit"
+                                            class="form-control" id="inputPassword3">
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="float: left;" class="col-sm-6 col-xl-6">
+                                <div class="row mb-3">
+                                    <label for="inputPassword3" class="col-sm-4 col-form-label">Course
+                                        Description:</label><br />
+                                    <div class="col-sm-10">
+                                        <textarea formControlName="course_description"
+                                        name="course_description" class="form-control" id="inputPassword3" rows="3" cols="30" style="width: 100%;">
+                                        </textarea>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+
+                            <button (click)="onsubmit()" class="btn btn-primary">Add Caourse Detail</button>
+                        </form>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+        <!-- Form End -->
+
+
+
+
+        <!--
+        <form [formGroup]="addForm" novalidate class="form">
+
+            <tr>
+                <td>First Name</td>
+                <td><input type="text" formControlName="first_name" name="first_name"></td>
+            </tr>
+            <tr>
+                <td>Last Name</td>
+                <td><input type="text" formControlName="last_name" name="last_name"></td>
+            </tr>
+            <tr>
+                <td>Email</td>
+                <td><input type="text" formControlName="email" name="email"></td>
+            </tr>
+            <tr>
+                <td>Password</td>
+                <td>
+                    <input formControlName="file" id="file" type="file" class="form-control"
+                        (change)="onFileChange($event)">
+                    <div *ngIf="f['file'].touched && f['file'].invalid" class="alert alert-danger">
+                        <div *ngIf="f['file'].errors && f['file'].errors['required']">File is required.</div>
+                    </div>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Image</td>
+                <td><input type="text" formControlName="password" name="password"></td>
+            </tr>
+
+            <tr>
+                <td>Gender</td>
+                <td>Male:<input type="radio" formControlName="gender" name="gender" value="Male">
+                    FeMale:<input type="radio" formControlName="gender" name="gender" value="FeMale">
+                </td>
+            </tr>
+
+            <tr>
+                <td>Hobbies</td>
+                <td *ngFor="let result of HobbyArray "><input type="checkbox" [ngModel]="result.value"
+                        (ngModelChange)="result.value=$event;addForm.get('hobbyField').setValue(parse())"
+                        [ngModelOptions]="{standalone:true}">
+                    {{result.name}}
+                </td>
+            </tr>
+
+            <tr>
+                <td>Country</td>
+                <td>
+                    <select formControlName="country" name="country">
+                        <option value="">Select Country</option>
+                        <option value="India">India</option>
+                        <option value="Pakistan">Pakistan</option>
+                        <option value="China">China</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><button (click)="onsubmit()">Add Student</button></td>
+            </tr>
+
+        </form>-->
+
+
+        <!-- Footer Start -->
+        <div class="container-fluid pt-4 px-4">
+            <div class="bg-secondary rounded-top p-4">
+                <div class="row">
+                    <div class="col-12 col-sm-6 text-center text-sm-start">
+                        &copy; <a href="#">Your Site Name</a>, All Right Reserved.
+                    </div>
+                    <div class="col-12 col-sm-6 text-center text-sm-end">
+                        <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+                        Designed By <a href="https://htmlcodex.com">HTML Codex</a>
+                        <br>Distributed By: <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+    </div>
+    <!-- Content End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+</div>
